@@ -1,0 +1,7 @@
+student_id,program,semester,attendance_percentage,quiz_1,quiz_2,quiz_3,assignment_1,assignment_2,midterm_marks,previous_gpa
+IU-1000,BS-AI,3,85.0,8,7,9,12,14,35,3.5
+IU-1001,BS-DS,4,65.0,4,3,5,8,7,15,2.1
+IU-1002,BS-CS,5,95.0,9,8,9,14,15,38,3.8
+IU-1003,BS-SE,2,50.0,2,3,1,5,4,10,1.8
+IU-1004,BS-AI,6,75.0,6,7,8,10,11,28,2.8
+
